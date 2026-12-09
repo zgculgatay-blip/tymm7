@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "Maarif DKAB",
+  "description": "Din Kültürü ve Ahlak Bilgisi TYMM yıllık plan, ders kazanımları, şube öğrenci listeleri, sure ezber (+/-) takip, akıllı tahta etkileşimli ders ve öğrenci portalı.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
